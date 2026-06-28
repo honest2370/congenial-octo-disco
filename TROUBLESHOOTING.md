@@ -1,6 +1,6 @@
 # SELLIZI Troubleshooting Guide
 
-## 🔧 Common Issues & Solutions
+## 🔧 Common Issues & Solution
 
 ### Authentication Issues
 
